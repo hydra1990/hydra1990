@@ -7,11 +7,6 @@ I’ve worked with Python, Java, TypeScript, JavaScript, Vue.js, Angular, Django
 ## GitHub statistics
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-stats/overview.dark.svg" />
-  <img alt="GitHub overview statistics" src="./profile-stats/overview.light.svg" width="100%" />
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-stats/contributions.dark.svg" />
   <img alt="GitHub contribution history and streaks" src="./profile-stats/contributions.light.svg" width="100%" />
 </picture>
@@ -19,11 +14,6 @@ I’ve worked with Python, Java, TypeScript, JavaScript, Vue.js, Angular, Django
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-stats/composition.dark.svg" />
   <img alt="Breakdown of GitHub contributions by type, including private contributions when enabled" src="./profile-stats/composition.light.svg" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-stats/languages.dark.svg" />
-  <img alt="Programming languages across public repositories" src="./profile-stats/languages.light.svg" width="100%" />
 </picture>
 
 ## Selected projects
@@ -39,6 +29,13 @@ Portal for the customers to make reservations of the luxury houses.
 Admin website for managing the Luhos Group business.
 
 ![Luhos Admin frontend](images/luHos-admin.png)
+
+### Luhos Backend
+
+API for managing both frontends and the apk. Uses Swagger for documentation.
+
+![Luhos Swagger frontend](images/luHos-swagger.png)
+
 
 ### TimeTracker
 
