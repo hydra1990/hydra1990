@@ -18,7 +18,7 @@ I’ve worked with Python, Java, TypeScript, JavaScript, Vue.js, Angular, Django
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-stats/composition.dark.svg" />
-  <img alt="Breakdown of GitHub contributions by type" src="./profile-stats/composition.light.svg" width="100%" />
+  <img alt="Breakdown of GitHub contributions by type, including private contributions when enabled" src="./profile-stats/composition.light.svg" width="100%" />
 </picture>
 
 <picture>
@@ -27,6 +27,25 @@ I’ve worked with Python, Java, TypeScript, JavaScript, Vue.js, Angular, Django
 </picture>
 
 ## Selected projects
+
+### Luhos Portal
+
+Portal for the customers to make reservations of the luxury houses.
+
+![Luhos Portal frontend](images/luHos-portal.png)
+
+### Luhos Admin
+
+Admin website for managing the Luhos Group business.
+
+![Luhos Admin frontend](images/luHos-admin.png)
+
+### TimeTracker
+
+Freelance project: a system for managing personal time in jobs, projects and
+tasks. It allows adding salaries and calculate approximate hourly rates per project.
+
+![TimeTracker time management system](images/time-tracker-web.png)
 
 ### GradeFlow (student-grades)
 
@@ -41,6 +60,12 @@ Built a website from a supplied design for a Cuban food company.
 [Visit the website](https://www.elreysrl.com/home) · [Alternate site](https://elrey.guajisoft.com/)
 
 ![Cárnicos El Rey website](images/guajiritos-carnicoselrey.png)
+
+### Guajiritos v2
+
+Common website with personalities for multiple Cuban tourism platforms.
+
+![Front v2](images/guajiritos.png)
 
 ### BeFit
 
@@ -111,7 +136,7 @@ Worked on Nova Light, a lightweight edition of Cuba’s Nova GNU/Linux distribut
 ## Experience
 
 ### Web Developer · LuHos Group
-**September 7, 2026 – Present**
+**September 7, 2026 – Present** · Developed two frontends, one backend and part of a mobile app for a luxury vacation rental company based in Miami.
 
 ### Web Developer · Guajiritos S.R.L.
 **October 2025 – February 2026** · Developed software for tourism, hotel, and travel management, as well as websites for local businesses.
